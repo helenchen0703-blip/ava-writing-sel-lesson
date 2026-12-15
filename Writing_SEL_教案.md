@@ -1,5 +1,5 @@
 # Writing / SEL 第2课教案
-## Ava · 本周三节课教学工作台 · 9月21–25日
+## Student A · 本周三节课教学工作台 · 9月21–25日
 
 **课时：** 60分钟  
 **目标：** 英文 POWER 修改真实 Example 2；中文写作独立构思与起笔；用 SEL 问题练习简短表达。
@@ -39,12 +39,12 @@
 **给学生的话：**
 > “这是你的 Example 2 原稿。请你先读一遍。你觉得每一句话在 POWER 里应该是什么颜色？为什么？”
 
-先让 Ava 独立尝试标色/分类，不打断、不提示。
+先让 Student A 独立尝试标色/分类，不打断、不提示。
 
 ---
 
 ## 4. What to Observe
-- Ava 是否能说出 T/I/D/E 各自代表什么？
+- Student A 是否能说出 T/I/D/E 各自代表什么？
 - 她是否能从原稿中找出哪些句子是“事实/细节”，哪些是“解释/说明”？
 - 她在标色时是否犹豫、犹豫点在哪一句？
 - 修改时她是先理解结构再改，还是直接改词？
@@ -70,8 +70,8 @@
 > Is the whole sentence Important Evidence, Detailed Explanation, or both? Why?”
 
 **预期诊断：**
-- 如果 Ava 只回答 "Important Evidence"：她可能把任何事实都当证据，还没理解 Explanation 的价值。
-- 如果 Ava 只回答 "Detailed Explanation"：她可能忽略了其中包含的文本事实。
+- 如果 Student A 只回答 "Important Evidence"：她可能把任何事实都当证据，还没理解 Explanation 的价值。
+- 如果 Student A 只回答 "Detailed Explanation"：她可能忽略了其中包含的文本事实。
 - 如果她能指出 "boys had to train to be soldiers" 是 Evidence，而 "Sparta was different because..." 是 Explanation：说明概念已较清晰，可降低概念支架。
 
 ---
@@ -79,7 +79,7 @@
 ## 7. Minimum Necessary Scaffold
 
 ### Scaffold A — 颜色解码卡（CONCEPT / ORGANIZATION）
-给 Ava 一张 POWER 颜色卡：
+给 Student A 一张 POWER 颜色卡：
 - 🟢 T = Topic：这篇文章讲什么？
 - 🟡 I = Important Evidence：文本里找到的事实/细节。
 - 🟠 D = Detailed Explanation：这个事实说明什么？为什么重要？
@@ -88,7 +88,7 @@
 每句只给 1 个颜色；遇到混合句时，用下划线标出 Evidence 部分，用括号标出 Explanation 部分。
 
 ### Scaffold B — Evidence / Explanation 分类器（CONCEPT）
-把原稿句子切成短条，让 Ava 放到两栏：
+把原稿句子切成短条，让 Student A 放到两栏：
 - **Evidence（证据）栏：** 可以直接在文本里找到的事实。
 - **Explanation（解释）栏：** 说明这个事实意味着什么。
 
@@ -101,10 +101,10 @@
 - *One difference is __________.*
 - *For example, __________.*
 
-Ava 只选需要的句型，填 1 个空即可。
+Student A 只选需要的句型，填 1 个空即可。
 
 ### Scaffold D — 中文写作独立宣言 + 5W1H 构思（INDEPENDENCE / ORGANIZATION）
-- 三个题目做成三张卡片，Ava 自己翻牌选。
+- 三个题目做成三张卡片，Student A 自己翻牌选。
 - 用 "5W1H 小问号" 帮助她口头构思：Who? What? Where? When? Why? How?
 - 明确规则：家长/老师只提问，不握笔、不改词、不代写。投稿规则要求 800–1500 字、原创声明、Word 文档、9月30日前发送至 `writinglab@lifeweek.com.cn`。
 
@@ -115,26 +115,26 @@ Ava 只选需要的句型，填 1 个空即可。
 |---|---|
 | Day 1（本课） | 使用颜色解码卡 + 分类器 + 句型框架完成修改；中文写作先用口头构思再写。 |
 | Day 2 | 收回分类器，只留颜色解码卡；中文写作减少口头 rehearsal，直接写。 |
-| Day 4 | 颜色卡只在卡住时出示；鼓励 Ava 自己说出 "这是 E 还是 D？" |
+| Day 4 | 颜色卡只在卡住时出示；鼓励 Student A 自己说出 "这是 E 还是 D？" |
 | Day 7+ | 回到学校原任务，独立使用 POWER 修改新段落。 |
 
 ---
 
 ## 9. Return to Original Task
-完成本课支架后，让 Ava 把修改后的 Example 2 与学校 POWER 图形组织器对照：
+完成本课支架后，让 Student A 把修改后的 Example 2 与学校 POWER 图形组织器对照：
 - 每个 I 是否对应一个 D？
 - T 是否在第一段开头？
 - E 是否在结尾？
 - 是否有至少一个 Athens 的细节和一个 Sparta 的细节？
 
-最终作品仍由 Ava 独立提交，家长不代笔。
+最终作品仍由 Student A 独立提交，家长不代笔。
 
 ---
 
 ## 10. Evidence to Record
 | 项目 | 记录 |
 |---|---|
-| 基线 | Ava 对 Example 2 的第一次 POWER 标色结果 |
+| 基线 | Student A 对 Example 2 的第一次 POWER 标色结果 |
 | 卡点 | 哪一句最犹豫（最常见：Sparta was different because... / 结尾句） |
 | 支架 | 使用了 Scaffold A/B/C/D 中的哪些 |
 | 反应 | 标色/分类/修改后正确率（独立 vs 带支架） |
